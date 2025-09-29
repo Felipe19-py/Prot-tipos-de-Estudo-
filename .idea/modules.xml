@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Prototipos teste/Prototipo Baralho/Prototipo Baralho.iml" filepath="$PROJECT_DIR$/Prototipos teste/Prototipo Baralho/Prototipo Baralho.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prototipos teste/Prototipo Biblioteca/Prototipo Biblioteca.iml" filepath="$PROJECT_DIR$/Prototipos teste/Prototipo Biblioteca/Prototipo Biblioteca.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prototipos teste/Prototipo estoque/Prototipo estoque.iml" filepath="$PROJECT_DIR$/Prototipos teste/Prototipo estoque/Prototipo estoque.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Prototipos Java.iml" filepath="$PROJECT_DIR$/.idea/Prototipos Java.iml" />
+    </modules>
+  </component>
+</project>
